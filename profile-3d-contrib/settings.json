@@ -1,15 +1,14 @@
-
 {
   "type": "normal",
   "backgroundColor": "#F8FAFC",
   "foregroundColor": "#0F172A",
   "strongColor": "#00D4AA",
-  "weakColor": "#CBD5E1",
+  "weakColor": "#0B1F33",
   "radarColor": "#00BFA6",
   "contribColors": [
-    "#E2E8F0",
-    "#164E63",
-    "#0E7490",
+    "#0B1F33",
+    "#123B59",
+    "#075985",
     "#0891B2",
     "#00D4AA"
   ],
