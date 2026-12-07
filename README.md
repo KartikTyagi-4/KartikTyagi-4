@@ -7,8 +7,7 @@
 <div align="center">
 
 <a href="https://github.com/KartikTyagi-4">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1020,50:102A43,100:00D4AA&text=Kartik%20Tyagi&fontColor=E6F1FF&fontSize=48&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20%7C%20AI%2FML&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Kartik Tyagi profile banner"/>
-</a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1020,50:102A43,100:00D4AA&text=Kartik%20Tyagi&fontColor=E6F1FF&fontSize=48&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Kartik Tyagi profile banner"/>
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=00D4AA&center=true&vCenter=true&width=760&lines=Building+reliable+software+and+useful+AI+products;Java+%7C+Python+%7C+React+%7C+Spring+Boot;Exploring+RAG%2C+LLMs%2C+and+backend+engineering;Learning+by+building+and+solving+DSA" alt="Animated typing introduction"/>
@@ -35,7 +34,7 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 ---
 
-## `$ tech --stack`
+## `Tech Stack`
 
 <div align="center">
 
@@ -55,7 +54,7 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 ---
 
-## `$ ls ./featured-projects`
+## `Featured Projects`
 
 <table>
   <tr>
@@ -100,7 +99,7 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 ---
 
-## `$ ./github-analytics`
+## `Github Analytics`
 
 <div align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
@@ -125,7 +124,7 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 ---
 
-## `$ ./leetcode`
+## `Leetcode`
 
 <div align="center">
 
@@ -140,7 +139,7 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 ---
 
-## `$ ./contribution-activity`
+## `Contribution Activity`
 
 <div align="center">
 
@@ -162,6 +161,7 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 **Thanks for visiting!**  
 *Always learning. Always building.*
+*KARTIK TYAGI*
 
 <img src="https://komarev.com/ghpvc/?username=KartikTyagi-4&style=flat-square&color=00D4AA&label=PROFILE+VIEWS" alt="Profile views"/>
 
