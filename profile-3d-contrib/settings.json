@@ -1,17 +1,17 @@
 
 {
-  "type": "custom",
-  "backgroundColor": "#0D1117",
-  "surfaceColor": "#161B22",
-  "frontColor": "#00D4AA",
-  "backColor": "#3572A5",
-  "radarColor": "#00D4AA",
+  "type": "normal",
+  "backgroundColor": "#F8FAFC",
+  "foregroundColor": "#0F172A",
+  "strongColor": "#00D4AA",
+  "weakColor": "#CBD5E1",
+  "radarColor": "#00BFA6",
   "contribColors": [
-    "#161B22",
-    "#3572A5",
-    "#256B8F",
-    "#00A98F",
+    "#E2E8F0",
+    "#164E63",
+    "#0E7490",
+    "#0891B2",
     "#00D4AA"
   ],
-  "growingAnimation": true
+  "growingAnimation": false
 }
