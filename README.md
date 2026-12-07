@@ -103,15 +103,17 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 ---
 
-## `GitHub Analytics`
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=KartikTyagi-4&show_icons=true&theme=tokyonight&hide_border=true" alt="Kartik's GitHub statistics"/>
+<img height="180" src="./profile/stats.svg" alt="Kartik's GitHub Statistics"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KartikTyagi-4&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
+<img height="180" src="./profile/top-langs.svg" alt="Kartik's Top Languages"/>
 
 </div>
+
 
 ---
 
