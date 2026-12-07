@@ -145,7 +145,15 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-customize.svg" width="100%" alt="Custom 3D Contribution Graph"/>
+  <div style="background-color: #f4f7fb; padding: 20px; border-radius: 12px;">
+
+    <img
+      src="./profile-3d-contrib/profile-customize.svg"
+      width="100%"
+      alt="Custom 3D Contribution Graph"
+    />
+
+  </div>
 
 </div>
 
