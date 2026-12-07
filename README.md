@@ -1,26 +1,168 @@
-# 💫 About Me:
-Kartik here 👋<br> Aspiring Software Engineer | Full stack developer  <br>  JAVA | PYTHON | TYPESCRIPT 🚀
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/kartiktyagi_4) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kartiktyagi04) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kartiktyagi024@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-
 <!--
-**KartikTyagi-4/KartikTyagi-4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  Profile README for KartikTyagi-4
+  Replace KartikTyagi_4 with your actual LeetCode username before publishing.
+  Review the project links and descriptions to ensure each repository is public and current.
 -->
+
+<div align="center">
+
+<a href="https://github.com/KartikTyagi-4">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1020,50:102A43,100:00D4AA&text=Kartik%20Tyagi&fontColor=E6F1FF&fontSize=48&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20%7C%20AI%2FML&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Kartik Tyagi profile banner"/>
+</a>
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=00D4AA&center=true&vCenter=true&width=760&lines=Building+reliable+software+and+useful+AI+products;Java+%7C+Python+%7C+React+%7C+Spring+Boot;Exploring+RAG%2C+LLMs%2C+and+backend+engineering;Learning+by+building+and+solving+DSA" alt="Animated typing introduction"/>
+</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/kartiktyagi04"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://kartiktyagidev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-00D4AA?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/KartikTyagi-4"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
+
+</div>
+
+---
+
+## `$ whoami`
+
+I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student interested in building practical software products, backend systems, and AI-powered applications.
+
+- Building full-stack applications with **Java, Spring Boot, React, and Python**.
+- Exploring **LLMs, Retrieval-Augmented Generation (RAG), and applied machine learning**.
+- Strengthening problem-solving skills through **Java DSA and SQL**.
+- Interested in Software Development, Backend Engineering, Full Stack Development, and AI/ML engineering.
+
+---
+
+## `$ tech --stack`
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,sql" alt="Java, Python, JavaScript, TypeScript and SQL"/>
+
+### Frontend & Backend
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,spring,fastapi" alt="React, Next.js, HTML, CSS, Tailwind, Spring and FastAPI"/>
+
+### Databases, Tools & Platforms
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,docker,postman,jenkins,linux,vscode" alt="MySQL, PostgreSQL, MongoDB, Git, GitHub, Docker, Postman, Jenkins, Linux and VS Code"/>
+
+### AI / ML
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv" alt="Python, PyTorch, TensorFlow and OpenCV"/>
+
+</div>
+
+---
+
+## `$ ls ./featured-projects`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KartikTyagi-4/GaragePro">GaragePro</a></h3>
+      <p>Garage service management platform for managing customers, vehicles, mechanics, services, and bookings.</p>
+      <p><strong>Stack:</strong> Next.js, FastAPI, PostgreSQL</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KartikTyagi-4/HireSense-AI-Powered-Recruitment-Platform">HireSense AI</a></h3>
+      <p>AI-powered recruitment platform concept focused on job discovery, applications, and resume-oriented insights.</p>
+      <p><strong>Stack:</strong> React, Vite, AI integrations</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://karvex-ai-assistant-v8zd.vercel.app/">KARVEX AI</a></h3>
+      <p>RAG-based AI assistant with document question answering and voice-oriented interaction.</p>
+      <p><strong>Stack:</strong> React, FastAPI, Gemini, embeddings</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://expense-tracker-3ys6.vercel.app/">Expense Tracker</a></h3>
+      <p>Expense management application with authentication and user-scoped CRUD operations.</p>
+      <p><strong>Stack:</strong> Java, Spring Boot, React</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KartikTyagi-4/TruthShield-AI">TruthShield AI</a></h3>
+      <p>AI/ML project exploring methods for assessing the reliability of digital content.</p>
+      <p><strong>Stack:</strong> Python, Machine Learning</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KartikTyagi-4/RAGSphere">RAGSphere</a></h3>
+      <p>Retrieval-Augmented Generation project exploring document retrieval and LLM-powered responses.</p>
+      <p><strong>Stack:</strong> Python, RAG, LLMs</p>
+    </td>
+  </tr>
+</table>
+
+> Keep this section focused: pin your strongest repositories and make sure each project README includes screenshots, setup instructions, features, and a live demo when available.
+
+---
+
+## `$ ./github-analytics`
+
+<div align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=KartikTyagi-4&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4AA&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" alt="Kartik's GitHub statistics"/>
+  </a>
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KartikTyagi-4&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4AA&text_color=C9D1D9&langs_count=8" alt="Most used programming languages"/>
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img src="https://streak-stats.demolab.com?user=KartikTyagi-4&theme=dark&hide_border=true&background=0D1117&ring=00D4AA&fire=FF9B42&currStreakLabel=00D4AA" alt="GitHub contribution streak"/>
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=KartikTyagi-4&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub profile trophies"/>
+  </a>
+</div>
+
+---
+
+## `$ ./leetcode`
+
+<div align="center">
+
+<!-- Replace KartikTyagi_4 with your real LeetCode username. -->
+<a href="https://leetcode.com/KartikTyagi_4/">
+  <img src="https://leetcard.jacoblin.cool/KartikTyagi_4?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode statistics for Kartik" />
+</a>
+
+<a href="https://leetcode.com/KartikTyagi_4/">Visit my LeetCode profile</a>
+
+</div>
+
+---
+
+## `$ ./contribution-activity`
+
+<div align="center">
+
+### Contribution Snake
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KartikTyagi-4/KartikTyagi-4/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KartikTyagi-4/KartikTyagi-4/output/github-contribution-grid-snake.svg"/>
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/KartikTyagi-4/KartikTyagi-4/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
+
+### 3D Contribution Graph
+<img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub contribution graph" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for visiting!**  
+*Always learning. Always building.*
+
+<img src="https://komarev.com/ghpvc/?username=KartikTyagi-4&style=flat-square&color=00D4AA&label=PROFILE+VIEWS" alt="Profile views"/>
+
+</div>
