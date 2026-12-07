@@ -99,28 +99,17 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 ---
 
-## `Github Analytics`
+## 📊 GitHub Analytics
 
-<div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=KartikTyagi-4&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4AA&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" alt="Kartik's GitHub statistics"/>
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KartikTyagi-4&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4AA&text_color=C9D1D9&langs_count=8" alt="Most used programming languages"/>
-  </a>
-</div>
+<p align="center">
+  <img height="180"
+    src="https://github-readme-stats.vercel.app/api?username=KartikTyagi-4&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="Kartik's GitHub statistics" />
 
-<div align="center">
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-    <img src="https://streak-stats.demolab.com?user=KartikTyagi-4&theme=dark&hide_border=true&background=0D1117&ring=00D4AA&fire=FF9B42&currStreakLabel=00D4AA" alt="GitHub contribution streak"/>
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=KartikTyagi-4&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub profile trophies"/>
-  </a>
-</div>
+  <img height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=KartikTyagi-4&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most used programming languages" />
+</p>
 
 ---
 
