@@ -143,17 +143,15 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 ### 3D Contribution Graph
 
-<table align="center" width="100%" bgcolor="#f4f7fb">
-  <tr>
-    <td align="center" cellpadding="20">
-      <img
-  src="./profile-3d-contrib/profile-green.svg"
+<div align="center">
+
+<img
+  src="./profile-3d-contrib/profile-customize.svg"
   width="100%"
-  alt="3D GitHub Contribution Graph"
-      />
-    </td>
-  </tr>
-</table>
+  alt="Kartik's Custom 3D Contribution Graph"
+/>
+
+</div>
 
 ---
 
