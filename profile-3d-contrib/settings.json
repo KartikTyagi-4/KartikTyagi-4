@@ -1,0 +1,17 @@
+
+{
+  "type": "custom",
+  "backgroundColor": "#0D1117",
+  "surfaceColor": "#161B22",
+  "frontColor": "#00D4AA",
+  "backColor": "#3572A5",
+  "radarColor": "#00D4AA",
+  "contribColors": [
+    "#161B22",
+    "#3572A5",
+    "#256B8F",
+    "#00A98F",
+    "#00D4AA"
+  ],
+  "growingAnimation": true
+}
