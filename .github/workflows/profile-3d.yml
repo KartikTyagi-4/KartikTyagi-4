@@ -20,6 +20,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: KartikTyagi-4
+          SETTING_JSON: profile-3d-contrib/settings.json
 
       - name: Commit generated graph
         run: |
