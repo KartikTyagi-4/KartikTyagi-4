@@ -103,8 +103,7 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 ---
 
-
-## 📊 GitHub Analytics
+## `GitHub Analytics`
 
 <div align="center">
 
@@ -113,7 +112,6 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 <img height="180" src="./profile/top-langs.svg" alt="Kartik's Top Languages"/>
 
 </div>
-
 
 ---
 
@@ -147,7 +145,7 @@ I'm **Kartik Tyagi**, a final-year Computer Science and Engineering student inte
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution graph"/>
+<img src="./profile-3d-contrib/profile-customize.svg" width="100%" alt="Custom 3D Contribution Graph"/>
 
 </div>
 
