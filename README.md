@@ -19,12 +19,10 @@
 <p align="center">
   <a href="https://github.com/KartikTyagi-4/RAGSphere"><img src="assets/project-1.svg" width="49%" alt="RAGSphere: Local and cloud RAG assistant with a web dashboard, CLI and PDF/image support."></a>
   <a href="https://github.com/KartikTyagi-4/Expense-Tracker"><img src="assets/project-2.svg" width="49%" alt="Expense-Tracker: Full-stack expense tracker: React, Spring Boot, JWT auth, MySQL, analytics dashboard."></a>
-  <a href="https://github.com/KartikTyagi-4/QA--Assessment-"><img src="assets/project-3.svg" width="49%" alt="QA--Assessment-: QA assessment: bug report, test cases and validation notes for a software testing task."></a>
-  <a href="https://github.com/KartikTyagi-4/weather-forecast"><img src="assets/project-4.svg" width="49%" alt="weather-forecast: Weather forecast web app built with JavaScript."></a>
-  <a href="https://github.com/KartikTyagi-4/portfolio"><img src="assets/project-5.svg" width="49%" alt="portfolio: My portfolio website, built with HTML."></a>
-  <a href="https://github.com/KartikTyagi-4/TruthShield-AI"><img src="assets/project-6.svg" width="49%" alt="TruthShield-AI: AI misinformation detection: NLP, ML, claim analysis, credibility scoring, fact-checking."></a>
-  <a href="https://github.com/KartikTyagi-4/GaragePro"><img src="assets/project-7.svg" width="49%" alt="GaragePro: Full-stack garage management: FastAPI, Next.js, PostgreSQL, bookings and mechanics."></a>
-  <a href="https://github.com/KartikTyagi-4/KARVEX-AI-Assistant"><img src="assets/project-8.svg" width="49%" alt="KARVEX-AI-Assistant: RAG assistant: React, Vite, FastAPI, Gemini, multilingual voice and document Q&amp;A."></a>
+  <a href="https://github.com/KartikTyagi-4/TruthShield-AI"><img src="assets/project-3.svg" width="49%" alt="TruthShield-AI: AI misinformation detection: NLP, ML, claim analysis, credibility scoring, fact-checking."></a>
+  <a href="https://github.com/KartikTyagi-4/GaragePro"><img src="assets/project-4.svg" width="49%" alt="GaragePro: Full-stack garage management: FastAPI, Next.js, PostgreSQL, bookings and mechanics."></a>
+  <a href="https://github.com/KartikTyagi-4/KARVEX-AI-Assistant"><img src="assets/project-5.svg" width="49%" alt="KARVEX-AI-Assistant: RAG assistant: React, Vite, FastAPI, Gemini, multilingual voice and document Q&amp;A."></a>
+  <a href="https://github.com/KartikTyagi-4/HireSense-AI-Powered-Recruitment-Platform"><img src="assets/project-6.svg" width="49%" alt="HireSense-AI-Powered-Recruitment-Platform: AI-assisted recruitment platform: React, Spring Boot, PostgreSQL, Python resume matching."></a>
 </p>
 
 <p align="center">
