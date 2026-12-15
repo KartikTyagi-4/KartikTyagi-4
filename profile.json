@@ -54,19 +54,23 @@
     },
     {
       "repo": "TruthShield-AI",
-      "description": "AI-powered misinformation detection platform: NLP, machine learning, claim analysis, credibility scoring, and automated fact-checking."
+      "description": "AI misinformation detection: NLP, ML, claim analysis, credibility scoring, fact-checking."
     },
     {
       "repo": "GaragePro",
-      "description": "Full-stack garage management platform: FastAPI, Next.js, PostgreSQL, service booking, mechanic management, and customer management.",
+      "description": "Full-stack garage management: FastAPI, Next.js, PostgreSQL, bookings and mechanics.",
       "language": "JavaScript",
       "language_color": "#f1e05a"
     },
     {
       "repo": "KARVEX-AI-Assistant",
-      "description": "AI-powered RAG assistant: React, Vite, FastAPI, Gemini API, Jina embeddings, multilingual voice interaction, and intelligent document-based question answering.",
+      "description": "RAG assistant: React, Vite, FastAPI, Gemini, multilingual voice and document Q&A.",
       "language": "HTML",
       "language_color": "#e34c26"
+    },
+    {
+      "repo": "HireSense-AI-Powered-Recruitment-Platform",
+      "description": "AI-assisted recruitment platform: React, Spring Boot, PostgreSQL, Python resume matching."
     }
   ],
   "tools": [
