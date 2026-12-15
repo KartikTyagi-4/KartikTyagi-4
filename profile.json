@@ -1,0 +1,86 @@
+{
+  "username": "KartikTyagi-4",
+  "name": "Kartik Tyagi",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Java",
+    "Python",
+    "Web Technologies"
+  ],
+  "chips": [
+    "@kartiktyagi_4",
+    "learning & building"
+  ],
+  "headlines": [
+    "Learning, building, and improving every day.",
+    "Java, Python and web technologies.",
+    "Projects: RAGSphere, Expense-Tracker, and more."
+  ],
+  "about": "I work with Java, Python and web technologies. Recent projects: RAGSphere, a local-and-cloud RAG assistant with a web dashboard and CLI, and Expense-Tracker, a full-stack app built with React, Spring Boot and MySQL.",
+  "now": "building projects and improving every day.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/kartiktyagi04",
+      "url": "https://linkedin.com/in/kartiktyagi04"
+    },
+    {
+      "kind": "instagram",
+      "label": "Instagram",
+      "handle": "@kartiktyagi_4",
+      "url": "https://instagram.com/kartiktyagi_4"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "KartikTyagi-4",
+      "url": "https://github.com/KartikTyagi-4"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "RAGSphere",
+      "description": "Local and cloud RAG assistant with a web dashboard, CLI and PDF/image support.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Expense-Tracker",
+      "description": "Full-stack expense tracker: React, Spring Boot, JWT auth, MySQL, analytics dashboard.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "QA--Assessment-",
+      "description": "QA assessment: bug report, test cases and validation notes for a software testing task."
+    },
+    {
+      "repo": "weather-forecast",
+      "description": "Weather forecast web app built with JavaScript.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "portfolio",
+      "description": "My portfolio website, built with HTML.",
+      "language": "HTML",
+      "language_color": "#e34c26"
+    }
+  ],
+  "tools": [
+    "java",
+    "py",
+    "js",
+    "ts",
+    "html",
+    "css",
+    "react",
+    "spring",
+    "nodejs",
+    "mysql",
+    "mongodb",
+    "git"
+  ]
+}
